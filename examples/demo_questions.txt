@@ -1,0 +1,10 @@
+Try these with:  python -m research_agent --mock --interactive
+
+Calculate 18% of 2450 and save a note about the result
+What is today's date in Karachi?
+Save a note: revise the loops chapter before Friday
+Show my notes
+Search my notes for loops
+Summarise: Cats sleep for long hours every day. Dogs need daily walks and training. Cats groom themselves carefully after meals. Birds sing early in the morning.
+Research the history of the printing press
+What did I ask before?
